@@ -1,0 +1,172 @@
+
+<!-- <nav class="navbar navbar-dark bg-danger p-2">
+  
+     <div>
+     <ul class="nav">
+     <li class="nav-link text-white" routerLink="/my-inbox" > <i class="fa-sharp fa-solid fa-inbox" style="color: black;"></i>My Inbox</li>
+      <li class="nav-link text-white" routerLink="/search"><i class="fa-solid fa-magnifying-glass" style="color: black;"></i>Search</li>
+      <li class="nav-link text-white"><i class="fa-solid fa-pencil" style="color: black;"></i>Initiation</li>
+   
+    <h3 class="navbar-text text-white fw-bold fs-5" style="margin-left:380px;">SBC APPROVAL PROCESS</h3>
+     </ul> 
+  </div>
+</nav> -->
+<app-navbar></app-navbar>
+
+<div class="text-center my-2">
+  <button class="btn btn-dark rounded-pill px-4 py-1">Initiation Screen</button>
+</div>
+<div>
+  <div class="container border-dark p-4 rounded" style="border:1px solid black;">
+  <h5 class="text-white p-2 mb-3 rounded" style="background-color: rgb(73, 73, 73);">Details</h5>
+
+  <form [formGroup]="initionForm" (ngSubmit)="savedata()">
+
+     <div>
+       <div class="row mb-3 align-items-start">
+      <!-- <div class="col-md-4"> -->
+         <div class="col-lg-3 col-md-4 col-sm-6">
+           <!-- <div class="col-lg-3 col-md-4 col-sm-6"> -->
+        <label class="form-label" ><b>Request ID</b></label>
+        <input type="text" class="form-control" disabled>
+         </div>
+        
+        <!-- formControlName="Request_ID" -->
+        <!-- <div ngIf="initionForm.get('Request_ID')?.touched && initionForm.get('Request_ID')?.invalid " class="'text-danger"></div> 
+      </div>-->
+
+      <!-- <div class="col-md-3">  -->
+         <div class="col-lg-3 col-md-4 col-sm-6">
+        <label class="form-label"><b>Initiation Date</b> </label>
+        <input type="date" class="form-control" disabled >
+      </div>
+      
+   
+
+    <!-- formControlName="INITIATION_DATE" -->
+
+    
+    <div class="row mb-3 align-items-start">
+      <!-- <div class="col-md-4"> -->
+         <div class="col-lg-3 col-md-4 col-sm-6">
+        <label class="form-label"><b>Sector</b></label>
+        <select class="form-select" formControlName="SECTOR">
+          <option value="">--Select--</option>
+          <option *ngFor="let t of listdata" [value]="t.SECTOR_TYPE">{{t.SECTOR_TYPE}}</option>
+        </select>
+         <div *ngIf="initionForm.get('SECTOR')?.touched && initionForm.get('SECTOR')?.invalid " class="text-danger">SECTOR IS REQUIRED</div>
+      </div>
+
+
+      <!-- <div class="col-md-4"> -->
+         <div class="col-lg-3 col-md-4 col-sm-6">
+        <label class="form-label"><b>Approving Authority</b></label>
+        <select class="form-select" formControlName="APPROVING_AUTHORITY">
+          <option value="">--Select--</option> 
+          <!-- <option *ngFor="let a of approve">{{a}}</option> -->
+           <option *ngFor="let t of listdata" [value]="t.APPROVING_RANGE">{{t.APPROVING_RANGE}}</option>
+        </select>
+        <div *ngIf="initionForm.get('APPROVING_AUTHORITY')?.touched && initionForm.get('APPROVING_AUTHORITY')?.invalid " class="text-danger">Aproving authority IS REQUIRED</div>
+      </div>
+    </div>
+
+    
+    <div class="row mb-3 align-items-start">
+      <!-- <div class="col-md-4"> -->
+         <div class="col-lg-3 col-md-4 col-sm-6">
+        <label class="form-label"><b>Project</b></label>
+        <select class="form-select" formControlName="PROJECT">
+          <option value="">--Select--</option> 
+           <option *ngFor="let t of listdata" [value]="t.PROJECTS_NAME">{{t.PROJECTS_NAME}}</option>
+        </select>
+        <div *ngIf="initionForm.get('PROJECT')?.touched && initionForm.get('PROJECT')?.invalid"
+     class="text-danger">
+  Project is required
+</div>
+      </div>
+
+      <!-- <div class="col-md-4"> -->
+         <div class="col-lg-3 col-md-4 col-sm-6">
+        <label class="form-label"><b>Part Description</b></label>
+        <select class="form-select" formControlName="PART_DESCRIPTION">
+          <option value="">--Select--</option>
+          <option *ngFor="let t of listdata" [value]="t.PART_DESCP">{{t.PART_DESCP}}</option>
+           <option value="Others">Others</option>
+        </select>
+        <!-- Please Specify textbox (ONLY for Others) -->
+       <div class="mt-2" *ngIf="initionForm.get('PART_DESCRIPTION')?.value === 'Others'">
+           <label class="form-label"><b>Please Specify</b></label>
+             <input type="text" class="form-control" formControlName="PART_DESCRIPTION_OTHER"></div>
+        <div *ngIf="initionForm.get('PART_DESCRIPTION')?.touched && initionForm.get('PART_DESCRIPTION')?.invalid"
+     class="text-danger">
+  Part Description is required
+</div>
+</div>
+
+
+      <div class="col-md-4 d-flex flex-column">
+    <label class="form-label"><b>Remarks</b></label>
+    <textarea class="form-control" rows="4" formControlName="REMARKS"></textarea>
+    <div *ngIf="initionForm.get('REMARKS')?.touched && initionForm.get('REMARKS')?.invalid"
+     class="text-danger">
+  Remarks are required
+</div>
+  </div>
+    </div>
+    </div>
+
+    <!--documents theory-->
+     <!-- <div class="mb-4" style="width:550px;height:300px;border:1px solid black"></div> -->
+      <h4>Document</h4>
+      <div>
+      <span><img src='../assets/images/crossbtn.jpg' width="50px" height="50px" (click)="deleteSelectedDocs()"></span>
+      <input type="file" class="mb-3 form control( "  style="width:400px;" (change)="onFileSelect($event)" name="doc" #fileInput>
+      <span ><img src="../assets/images/uparrow.jpg" width="30px" height="30px" (click)="uploaddoc(fileInput)" style="cursor:pointer;" style="background-color:black;"></span>
+      <div></div>
+    
+      <div *ngIf="showError" class="text-danger"><b>please select a document before uploading</b></div>
+      </div>
+      
+      <table class="table-bordered" style="width:500px;height:150px;">
+        <thead class="bg-dark text-light">
+          <tr>
+          <th><input type="checkbox" ></th>
+          <th>Doc_Name</th>
+          <th>Uploaded_By</th>
+          <th>Uploaded_On</th>
+          </tr>
+        </thead>
+        <tbody>
+           <tr *ngFor="let d of doclist">
+             <td><input type="checkbox" #chk (change)="d.selected=chk.checked"></td>
+             <td>{{d.docName}}</td>
+              <td>{{d.uploadby}}</td>    
+               <td>{{d.uploadon|date:'yyyy-MM-dd'}}</td>
+               </tr>
+               </tbody>
+               </table>
+              
+      
+    </div> 
+    <table>
+      <tbody>
+      <tr *ngIf="showModuleManager"><td><b>Module Manager</b></td><td><input type="text" style="border:1px solid black;width:250px;height: 40px;border-radius: 5px;"></td></tr>
+      <tr *ngIf="showCommodityHOD"><td><b>Commodity HOD</b></td><td><input type="text" style="border:1px solid black;width:250px;height: 40px;border-radius: 5px;"></td></tr>
+      <tr *ngIf="showPCMHead "><td><b>PCM Head</b></td><td><input type="text" style="border:1px solid black;width:250px;height: 40px;border-radius: 5px;"></td></tr>
+      </tbody>
+    </table>
+
+    <!-- Buttons -->
+    <div class="text-end">
+      <button type="submit" class="btn btn-danger" >Save</button>
+      <button type="submit" class="btn btn-danger" style="margin-left: 3px;"> <i class="fa-solid fa-paper-plane"></i> Submit</button>
+    </div>
+   </form>
+   
+   
+</div>
+</div>
+
+
+
+

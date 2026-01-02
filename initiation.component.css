@@ -1,0 +1,38 @@
+
+input{
+    border:1px solid rgb(139, 138, 138);
+}
+option{
+    border:1px solid rgb(139, 138, 138);
+}
+select{
+    border:1px solid rgb(139, 138, 138);
+}
+textarea
+{
+    border:1px solid rgb(139, 138, 138);
+}
+
+.remarks-box {
+  height: 38px !important; /* same as dropdown height */
+  resize: none; /* prevents manual resizing */
+}
+
+/* Default link style */
+.custom-link {
+  color: white !important;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+/* Hover effect */
+.custom-link:hover {
+  background-color: rgb(197, 19, 19);  /* red */
+  color: white !important;
+}
+
+/* Active (after clicking) */
+.custom-link.active {
+  background-color: rgb(197, 19, 19);  /* red */
+  color: white !important;
+}

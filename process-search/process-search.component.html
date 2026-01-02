@@ -1,0 +1,252 @@
+<!-- <nav class="navbar navbar-dark bg-danger p-2">
+  <div class="container-fluid">
+    <ul class="nav">
+      <li class="nav-link text-white">My Inbox</li>
+      <li class="nav-link text-white">Search</li>
+      <li class="nav-link text-white" routerLink="/initiation">Initiation</li>
+   
+    <li class="navbar-text text-white fw-bold fs-5" style="margin-left:380px;">SBC APPROVAL PROCESS</li>
+     </ul>
+  </div>
+</nav>
+
+<div style="display:flex; margin-top: 30px; ">
+  <button class="but">Process Search</button>
+  <button class="but">Saved Search</button>
+</div>
+<hr>
+ -->
+
+
+<div class="row mb-3">
+    <div  class="col-md-4">
+        
+         <form style="border: 1px solid black;margin-left: 10px;border-radius: 7px;">
+        <!-- <div class="container border p-4">  -->
+    
+  <!-- <h5  style="background-color: rgb(73, 73, 73);" >Filter</h5> -->
+<h5 class="text-white p-2 mb-3 rounded" style="background-color: rgb(60, 59, 59);">Filter</h5>
+       <div style="padding: 10px;">
+            <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label">Request ID</label>
+            </div>
+            <div class="col-md-6">
+            <input type="text" class="form-control">
+            </div>
+            </div>
+
+
+           <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label">Sector</label>
+            </div>
+            <div class="col-md-6">
+            <select class="form-select">
+                <option>--Select--</option>
+            </select>
+            </div>
+            </div>
+
+
+            <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label">Approving Authority</label>
+             </div>
+            <div class="col-md-6">
+            <select class="form-select">
+                <option>--select--</option>
+            </select>
+            </div>
+            </div>
+
+
+           <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label">Project</label>
+             </div>
+            <div class="col-md-6">
+            <select class="form-select">
+                <option>--select--</option>
+            </select>
+            </div>
+            </div>
+
+
+            
+          <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label">Part Description</label>
+            </div>
+            <div class="col-md-6">
+            <select class="form-select">
+                <option>--select--</option>
+            </select>
+            </div>
+            </div>
+
+
+            <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label">Status</label>
+             </div>
+            <div class="col-md-6">
+            <select class="form-select">
+                <option>--select--</option>
+            </select>
+            </div>
+            </div>
+
+
+           <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label"> Initiator</label>
+            </div>
+            <div class="col-md-6">
+            <input type="search" class="form-control">
+            </div>
+            </div>
+
+           <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label"> Initiated From</label>
+            </div>
+            <div class="col-md-6">
+            <input type="date" class="form-control">
+            </div>
+            </div>
+
+
+             <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label">Initiated To</label>
+            </div>
+            <div class="col-md-6">
+            <input type="date" class="form-control">
+            </div>
+            </div>
+
+
+            <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label">Current Holder</label>
+            </div>
+            <div class="col-md-6">
+            <input type="search" class="form-control">
+            </div>
+            </div>
+
+             <div class="row mb-3">
+            <label class="form-label"><input type="checkbox"> Show Latest Revision</label>
+           </div>
+
+        <div class="row mb-3">
+            <div class="col-md-4">
+                </div>
+                <div class="col-md-4">
+            <button type="search" class="btn btn-danger" >Search</button>
+            <button type="Clear" class="btn btn-danger" style="margin-left: 4px;">Clear</button>
+            </div>
+       </div>
+       </div>
+
+
+            </form> 
+    </div>
+    
+        <div class="col-md-8">
+            <nav style="display: flex;">
+                <button style="background-color: rgb(197, 19, 19);color: white;">Export TO Excel</button>
+                <button style="background-color: rgb(197, 19, 19);color: white;margin-left: 10px;">PDF</button>
+                <button style="background-color: rgb(197, 19, 19); color: white;margin-left: 10px;">Revise</button>
+
+                 <span style="display: flex;margin-left: 250px;">
+                <p><b>No.of Records:0</b></p>
+                <button style="background-color: rgb(197, 19, 19);color: white;"><i class="fa-solid fa-angles-left"></i></button>
+                <button style="background-color: rgb(197, 19, 19);color: white;"><i class="fa-solid fa-angle-left"></i></button>
+                <button style="background-color: rgb(197, 19, 19);color: white;"><i class="fa-solid fa-chevron-right"></i></button>
+                <button style="background-color: rgb(197, 19, 19);color: white;"><i class="fa-solid fa-angles-right"></i></button>
+
+                 </span>
+            </nav>
+           
+            <br>
+            <br>
+            <div class="tableContainer">
+                <table>
+                    <tr>
+                    <th>Idx</th>
+                    <th>Request ID</th>
+                    <th>Sector</th>
+                    <th>Approvity Authority</th>
+                    <th>Project</th>
+                    <th>Part Description</th>
+                    <th>Initiator</th>
+                    <th>Initiated On</th>
+                    <th>Current Stage</th>
+                    <th>Current Holder</th>
+                    <th>Status</th>
+                    <th>Revision</th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>4</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>2</td>
+                        <td>1</td>
+                        </tr>
+                        <tr></tr>
+                        <tr></tr>
+                        <tr>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>4</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>2</td>
+                    </tr>
+                     <tr>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>4</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>4</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>2</td>
+                    </tr>
+
+
+                </table>
+            </div>
+        </div>
+        </div>
+        
+
+
+

@@ -1,0 +1,78 @@
+
+<div class="row mb-3">
+    <div  class="col-md-4">
+        
+         <form style="border: 1px solid black;margin-left: 10px;">
+        <!-- <div class="container border p-4">  -->
+    
+  <h5 class="bg-dark-gray text-white p-2 mb-3 rounded" style="background-color: rgb(73, 73, 73);">Filter</h5>
+
+       <div style="padding-left: 10px;">
+            <div class="row mb-3">
+            <div class="col-md-4">
+            <label class="form-label">Request ID</label>
+            </div>
+            <div class="col-md-6">
+            <input type="text" class="form-control" [(ngModel)]="requestId" name="requestId">
+            </div>
+            </div>
+
+
+            <div class="row mb-3">
+            <div class="col-md-4">
+                </div>
+                <div class="col-md-4">
+            <button type="search" class="btn btn-danger" (click)="searchReqId()">Search</button>
+            <button type="Clear" class="btn btn-danger" style="margin-left:4px ;" (click)="clear()">Clear</button>
+            </div>
+            </div>
+            </div>
+            </form> 
+    </div>
+    
+        <div class="col-md-8">
+            <nav style="display: flex;">
+                <button style="color: white;" class="bg-danger" (click)="delete()">Delete</button>
+                <button style="color: white;margin-left: 10px;" class="bg-danger">Export To Excel</button>
+           
+            <span style="display: flex;margin-left: 250px;">
+                <p><b>No.of Records:{{resultlist.length}}</b></p>
+                <button style="color: white;" class="bg-danger"><i class="fa-solid fa-angles-left"></i></button>
+                <button style="color: white;" class="bg-danger"><i class="fa-solid fa-angle-left"></i></button>
+                <button style="color: white;" class="bg-danger"><i class="fa-solid fa-chevron-right"></i></button>
+                <button style="color: white;" class="bg-danger"><i class="fa-solid fa-angles-right"></i></button>
+
+                 </span>
+                 </nav>
+            <br>
+            <br>
+            <div class="tableContainer">
+                <table>
+                    <thead>
+                    <tr>
+                    <th><input type="checkbox" (change)="selectAll($event)"></th>
+                    <th>Request ID</th>
+                    <th>Sector</th>
+                    <th>Approvity Authority</th>
+                    <th>Project</th>
+                    <th>Part Description</th>
+                    <th>Saved Date</th>
+                    </tr>
+                    </thead>
+                    <tbody >
+                    <tr *ngFor="let row of resultlist; let i=index">
+                        <td><input type="checkbox" [(ngModel)]="row.selected"></td>
+                        <td>{{ row.REQUEST_ID }}</td>
+                        <td>{{ row.SECTOR }}</td>
+                        <td>{{ row.APPROVING_AUTHORITY }}</td>
+                        <td>{{ row.PROJECT }}</td>
+                        <td>{{ row.PART_DESCRIPTION }}</td>
+                        <td>{{ row.INITIATION_DATE | date:'yyyy-MM-dd' }}</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        </div>
+        
+

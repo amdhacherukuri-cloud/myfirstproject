@@ -1,0 +1,15 @@
+
+li{
+    
+    /* padding-left: 40px;
+    padding: ; */
+    list-style: none;
+    font-weight: bold;
+}
+li:hover{
+    background-color: aliceblue;
+    color: black;
+    
+
+    
+}

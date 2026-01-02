@@ -1,0 +1,310 @@
+<!-- 
+<nav class="navbar navbar-dark bg-danger p-2">
+  <div class="container-fluid">
+    <ul class="nav">
+     <li class="nav-link text-white" routerLink="/my-inbox"> <i class="fa-sharp fa-solid fa-inbox" style="color: black;"></i>My Inbox</li>
+      <li class="nav-link text-white" routerLink="/search"><i class="fa-solid fa-magnifying-glass" style="color: black;"></i>Search</li>
+      <li class="nav-link text-white" routerLink="/initiation"><i class="fa-solid fa-pencil" style="color: black;"></i>Initiation</li>
+   
+    <li class="navbar-text text-white fw-bold fs-5" style="margin-left:380px;">SBC APPROVAL PROCESS</li>
+     </ul>
+  </div>
+</nav> -->
+<app-navbar></app-navbar>
+
+<div class="container border-dark p-4 rounded" style="border:1px solid black;width:1000%;height: 600px;margin-top: 10px;">
+  <h5 class="text-white p-2 mb-3 rounded" style="background-color: rgb(73, 73, 73);">Process Tasks</h5>
+</div>
+
+
+<!-- 
+<!--colors text and background colors-
+<p class="text-danger bg-info">Hello world</p>
+<p class="text-success bg-secondary">Hello world</p>
+<p class="text-light bg-dark">Hello world</p>
+<p class="text-dark bg-success">Hello world</p>
+<p class="text-primary bg-danger">Hello world</p>
+<p class="text-secondary bg-primary">Hello world</p>
+<p class="text-dark bg-warning">Hello world</p>
+<button class="btn btn-outline-danger">submit</button>
+<button class="btn btn-danger btn-outline-dark">submit</button>
+<button class="btn btn-success btn-outline-info">submit</button>
+<br>
+<br>
+
+<style>
+  li{
+    padding:5px;
+  }
+li:hover{
+  background-color: black;
+  color:white;
+  padding:5px;
+
+}
+</style>
+<!--list
+<div class="container bg-info">
+<ol class="list-inline">
+  <li class="list-inline-item">hello</li>
+  <li class="list-inline-item">hai</li>
+  <li class="list-inline-item">welcome</li>
+  <li class="list-inline-item">bye</li>
+</ol>
+</div>
+
+<!--images
+<div class="container">
+  <img src="../assets/images/flower.jpg" alt="hwllo" width="200px" height="100px">
+  <br>
+  <br>
+  <img src="../assets/images/flower.jpg" class="img-fluid" width="200px" height="100px">
+  <br>
+  <br>
+  <img src="../assets/images/flower.jpg" class="img-thumbnail" width="200px" height="100px">
+
+<br>
+  <br>
+  <img src="../assets/images/flower.jpg" class="rounded-circle" width="200px" height="100px">
+<br>
+  <br>
+  <img src="../assets/images/flower.jpg" class="rounded-pill" width="200px" height="100px">
+</div>
+<br>
+<br>
+
+<!-- tables 
+<div class="container" style="width:800px;">
+<table class="table table-bordered table-striped table-hover table caption-top" >
+   <caption>List of users</caption>
+  <thead>
+  <tr class="table-dark">
+<th  >name </th>
+<th >age </th>
+<th >name </th>
+<th >age </th>
+</tr>
+</thead>
+<tbody>
+<tr class="table-primary" >
+  <td>1</td>
+   <td>1</td>
+    <td>1</td>
+     <td>1</td>
+</tr>
+<tr class="table-secondary">
+   <td>1</td>
+    <td>1</td>
+     <td>1</td>
+      <td>1</td>
+</tr>
+<tr  class="table-primary">
+   <td>1</td>
+    <td>1</td>
+     <td>1</td>
+      <td>1</td>
+</tr>
+<tr  class="table-secondary">
+   <td>1</td>
+    <td>1</td>
+     <td>1</td>
+      <td>1</td>
+</tr>
+<tr  class="table-primary">
+   <td>1</td>
+    <td>1</td>
+     <td>1</td>
+      <td>1</td>
+</tr>
+</tbody>
+</table>
+</div>
+<br>
+<br>
+
+<!--forms
+<!-- by using form-control to styles ,sizing,focus states and more 
+
+
+
+<div class="container">
+<form>
+
+  
+  <label class="form-label" for=""  >First_Name</label>
+  <input type="text" class="form-control w-50 border-secondary">
+  
+  <label class="form-label">Last_Name</label>
+  <input type="text" class="form-control w-50 border-secondary">
+ 
+  <label class="form-label">Email</label>
+  <input type="text" class="form-control w-50 border-secondary">
+ 
+  <label class="form-label">Phone_Number</label>
+  <div class="input-group w-50">
+    <label class="input-group-text border-primary">+91</label>
+    <input type="text" class="form-control border-secondary">
+  </div>
+
+  <label class="form-label">Globe_Trotter</label>
+  <div class="input-group w-50">
+    <label class="input-group-text border-primary">😍</label>
+    <input type="text" class="form-control border-secondary">
+    <label class="input-group-text border-primary">🤣</label>
+  </div>
+
+  <label class="form-label">Smily_Emoji</label>
+  <div class="input-group w-50">
+     <input type="text" class="form-control border-secondary">
+    <label class="input-group-text border-primary">😊</label>
+     <input type="text" class="form-control border-secondary">
+  </div>
+  <label>
+    Address
+  </label>
+  <textarea row="3" cols="6" class="form-control border-secondary w-50" ></textarea>
+
+  <label class="form-label">State</label>
+  <select class="form-select w-50 border-secondary">
+  <option>Andhra Pradesh</option>
+  <option>Telanagana</option>
+  <option>karnataka</option>
+  <option>Tamilnadu</option>
+  </select>
+  <br>
+
+  <label>Languages</label>
+  <div style="display: flex;">
+  <div class="form-check">
+    <input type="checkbox" class="form-check-input border-secondary" id="eng">
+    <label class="form-check-label" for="eng">english</label>
+  </div>
+  <div class="form-check">
+    <input type="checkbox" class="form-check-input border-secondary" id="tel">
+    <label class="form-check-label" for="tel">Telugu</label>
+  </div>
+  </div>
+
+  <label class="form-label">Example Range</label>
+  <input type="range" class="form-range w-50 border-dark">
+  <input type="range">
+
+  <label class="form-label">file</label>
+  <input type="file" class="form-control">
+
+  <label class="form-label">file</label>
+  <input type="text" class="form-control">
+  
+  <button class="btn btn-danger">submit</button>
+  <button class="btn btn-success">login</button>
+</form>
+</div>
+<br>
+
+<!--card 
+<div style="display:flex ;">
+<div class="card" style="width:300px;" >
+  <img src="../assets/images/flower.jpg" class="img-card-top">
+  <div class="card-body">
+  <h3>this is headinh</h3>
+  <p>hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+    hhhhhhhhhh</p>
+    <p>price :500</p>
+    <p class="btn btn-primary">Add Cart</p>
+  </div>
+</div>
+
+<div class="card" style="width:300px;" >
+  <img src="../assets/images/flo2.jpeg" class="img-card-top">
+  <div class="card-body">
+  <h3>this is headinh</h3>
+  <p>hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+    hhhhhhhhhh</p>
+    <p>price :500</p>
+    <p class="btn btn-primary">Add Cart</p>
+  </div>
+</div>
+
+<div class="card" style="width:300px;" >
+  <img src="../assets/images/flo3.jpg" class="img-card-top">
+  <div class="card-body">
+  <h3>this is headinh</h3>
+  <p>hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+    hhhhhhhhhh</p>
+    <p>price :500</p>
+    <p class="btn btn-primary">Add Cart</p>
+  </div>
+</div>
+</div>
+<br>
+<br>
+
+
+
+<br>
+<br>
+
+
+<!--popup component
+<div class="text-center">
+  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#login">loginform</button>
+</div>
+<div  class="modal fade" id="login">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+  <div class="modal-header">
+    <h3 class="w-100 text-center">Login FORM</h3>
+    <button data-bs-dismiss="modal " class="btn btn-primary">X</button>
+  </div>
+  <div class="modal-body">
+    <div class="form-group">
+      <label class="form-label" >Email:</label>
+      <input type="email" class="form-control  border-secondary">
+    </div>
+    <div class="form-group">
+       <label class="form-label">Password:</label>
+      <input type="password" class="form-control  border-secondary">
+    </div>
+  </div>
+  <div class="modal-footer">
+    <button class="btn btn-danger" data-bs-dismiss="modal">close</button>
+    <button class="btn btn-success">success</button>
+  </div>
+</div>
+</div>
+</div>
+<br>
+<br>
+<!--grid systems-->
+<!-- <div class="row container">
+  <div class="col bg-primary text-light">1</div>
+  <div class="col bg-dark text-light">2</div>
+  </div>
+<br>
+<div class="row container">
+  <div class="col-3 bg-primary text-light">3</div>
+  <div class="col col-4 bg-dark text-light">4</div>
+   <div class="col-3 bg-primary text-light">3</div>
+  <div class="col col-2 bg-dark text-light">4</div>
+<div class="col-3 bg-primary text-light">4</div>
+<div class="col col-4 bg-dark text-light">4</div>
+ 
+
+ <div class="row container">
+  <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-primary">col</div>
+   <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-dark">col</div>
+
+    <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-warning">col</div>
+     <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-danger">col</div>
+
+     <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-primary">col</div>
+   <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-dark">col</div>
+
+    <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-warning">col</div>
+     <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-danger">col</div>
+
+      <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-warning">col</div>
+     <div class="col col-sm-12 col-md-6 col-lg-4 col-xl-3 bg-danger">col</div>
+ </div>
+  -->
